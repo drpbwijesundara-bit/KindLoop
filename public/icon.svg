@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#FFFFFF"/>
+  <rect x="4" y="4" width="504" height="504" rx="108" stroke="#DDE3DC" stroke-width="8"/>
+  <g transform="translate(36, 92) scale(0.86)">
+    <defs>
+      <linearGradient id="kliBlue" x1="160" y1="45" x2="210" y2="335" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#1A96E8"/>
+        <stop offset="52%" stop-color="#0267C4"/>
+        <stop offset="100%" stop-color="#004496"/>
+      </linearGradient>
+      <linearGradient id="kliBlueHead" x1="340" y1="104" x2="375" y2="156" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#1EA4F2"/>
+        <stop offset="100%" stop-color="#0264C0"/>
+      </linearGradient>
+      <linearGradient id="kliGreen" x1="145" y1="145" x2="450" y2="325" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#13CD76"/>
+        <stop offset="50%" stop-color="#059B52"/>
+        <stop offset="100%" stop-color="#00763D"/>
+      </linearGradient>
+      <linearGradient id="kliGreenHead" x1="138" y1="104" x2="174" y2="156" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#1AD47D"/>
+        <stop offset="100%" stop-color="#03944E"/>
+      </linearGradient>
+    </defs>
+    <circle cx="154" cy="132" r="23" fill="url(#kliGreenHead)"/>
+    <path
+      d="M 105 260
+         C 103 206, 124 166, 154 166
+         C 178 166, 198 184, 222 212
+         C 246 146, 286 50, 360 50
+         C 432 50, 476 112, 476 190
+         C 476 268, 428 330, 356 330
+         C 318 330, 286 316, 260 294
+         L 284 264
+         C 306 282, 330 290, 354 290
+         C 402 290, 434 246, 434 190
+         C 434 134, 402 90, 356 90
+         C 302 90, 266 174, 244 238
+         L 220 264
+         C 198 228, 178 202, 156 202
+         C 134 202, 122 228, 118 256
+         C 115 262, 107 265, 105 260
+         Z"
+      fill="url(#kliGreen)"
+    />
+    <circle cx="358" cy="132" r="23" fill="url(#kliBlueHead)"/>
+    <path
+      d="M 407 260
+         C 409 206, 388 166, 358 166
+         C 326 166, 294 194, 264 232
+         C 226 278, 192 292, 158 292
+         C 110 292, 78 246, 78 190
+         C 78 134, 110 90, 156 90
+         C 182 90, 206 100, 226 118
+         L 250 84
+         C 226 62, 194 50, 156 50
+         C 82 50, 36 112, 36 190
+         C 36 268, 86 330, 158 330
+         C 208 330, 248 298, 288 250
+         C 316 218, 336 202, 356 202
+         C 378 202, 390 228, 394 256
+         C 397 262, 405 265, 407 260
+         Z"
+      fill="url(#kliBlue)"
+    />
+  </g>
+</svg>

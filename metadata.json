@@ -1,0 +1,6 @@
+{
+  "name": "KindLoop",
+  "description": "Pass kindness forward anonymously, watch your kindness tree grow, and explore your Year in Kindness.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
